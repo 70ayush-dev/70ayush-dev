@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="Ayush Singh — PHP and TYPO3 Developer at NET2TYPO Web Services">
+  <rect width="1200" height="380" rx="12" fill="#f7f5ef"/>
+  <rect x="1" y="1" width="1198" height="378" rx="12" fill="none" stroke="#d5d8d3" stroke-width="2"/>
+  <!-- faint editorial grid -->
+  <g stroke="#172126" stroke-opacity="0.06">
+    <path d="M200 0V380M400 0V380M600 0V380M800 0V380M1000 0V380"/>
+    <path d="M0 95H1200M0 190H1200M0 285H1200"/>
+  </g>
+  <!-- masthead -->
+  <text x="64" y="66" font-family="'Space Grotesk','Trebuchet MS',Arial,sans-serif" font-size="30" font-weight="600" letter-spacing="-1" fill="#172126">ayush404<tspan fill="#2349c6">.</tspan></text>
+  <text x="1136" y="66" text-anchor="end" font-family="'Source Sans 3','Segoe UI',Arial,sans-serif" font-size="17" fill="#4c585d">Bhavnagar, India → Germany &amp; Europe</text>
+  <line x1="64" y1="92" x2="1136" y2="92" stroke="#d5d8d3" stroke-width="1.5"/>
+  <!-- headline -->
+  <text x="64" y="172" font-family="'Space Grotesk','Trebuchet MS',Arial,sans-serif" font-size="72" font-weight="600" letter-spacing="-2.5" fill="#172126">Ayush Singh<tspan fill="#2349c6">.</tspan></text>
+  <text x="66" y="222" font-family="'Space Grotesk','Trebuchet MS',Arial,sans-serif" font-size="34" font-weight="500" letter-spacing="-1" fill="#172126">Building the <tspan fill="#2349c6">systems</tspan> behind modern web experiences.</text>
+  <text x="66" y="262" font-family="'Source Sans 3','Segoe UI',Arial,sans-serif" font-size="20" fill="#4c585d">PHP / TYPO3 Developer at NET2TYPO Web Services · TYPO3 v11–v14</text>
+  <!-- system nodes -->
+  <g font-family="'Source Sans 3','Segoe UI',Arial,sans-serif" font-size="16" font-weight="600">
+    <g><rect x="64" y="292" width="150" height="42" rx="4" fill="#e9eeff" stroke="#2349c6"/><circle cx="88" cy="313" r="5" fill="#2349c6"><animate attributeName="opacity" values="1;.35;1" dur="2.4s" repeatCount="indefinite"/></circle><text x="104" y="319" fill="#172126">TYPO3</text></g>
+    <text x="222" y="319" fill="#2349c6">→</text>
+    <g><rect x="252" y="292" width="150" height="42" rx="4" fill="#ffffff" stroke="#78817f"/><circle cx="276" cy="313" r="5" fill="#78817f"/><text x="292" y="319" fill="#172126">PHP · APIs</text></g>
+    <text x="410" y="319" fill="#2349c6">→</text>
+    <g><rect x="440" y="292" width="170" height="42" rx="4" fill="#ffffff" stroke="#78817f"/><circle cx="464" cy="313" r="5" fill="#78817f"/><text x="480" y="319" fill="#172126">AI · RAG</text></g>
+    <text x="618" y="319" fill="#2349c6">→</text>
+    <g><rect x="648" y="292" width="210" height="42" rx="4" fill="#ffffff" stroke="#78817f"/><circle cx="672" cy="313" r="5" fill="#78817f"/><text x="688" y="319" fill="#172126">SEO · AEO · GEO</text></g>
+    <text x="1136" y="319" text-anchor="end" font-size="15" font-weight="400" fill="#4c585d">Systems, not just websites.</text>
+  </g>
+</svg>
