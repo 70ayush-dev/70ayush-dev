@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-labelledby="title desc">
+<title id="title">Ayush Singh at a glance</title>
+<desc id="desc">3+ years experience, 10+ TYPO3 extensions, 300k+ records processed. Core stack TYPO3, PHP, Python, Vue and AI RAG.</desc>
+<rect width="900" height="260" rx="18" fill="#f7f5ef"/>
+<rect x="1" y="1" width="898" height="258" rx="17" fill="none" stroke="#d8d2c4"/>
+<g font-family="Inter, Segoe UI, Arial, sans-serif" fill="#172126">
+<text x="36" y="42" font-size="15" font-weight="700" letter-spacing="2" fill="#2349c6">GITHUB AT A GLANCE</text>
+<text x="864" y="42" font-size="15" font-weight="700" text-anchor="end">ayush404<tspan fill="#2349c6">.</tspan></text>
+<line x1="36" y1="58" x2="864" y2="58" stroke="#d8d2c4"/>
+<g>
+<circle cx="58" cy="104" r="17" fill="#2349c6"/><text x="58" y="110" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">◷</text>
+<text x="88" y="100" font-size="25" font-weight="800">3+ years</text><text x="88" y="124" font-size="14" fill="#5b666d">European clients</text>
+<circle cx="330" cy="104" r="17" fill="#172126"/><text x="330" y="110" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">⬢</text>
+<text x="360" y="100" font-size="25" font-weight="800">10+</text><text x="360" y="124" font-size="14" fill="#5b666d">TYPO3 extensions</text>
+<circle cx="592" cy="104" r="17" fill="#2349c6"/><text x="592" y="110" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">↗</text>
+<text x="622" y="100" font-size="25" font-weight="800">300k+</text><text x="622" y="124" font-size="14" fill="#5b666d">records via ETL pipelines</text>
+</g>
+<line x1="36" y1="152" x2="864" y2="152" stroke="#d8d2c4"/>
+<text x="36" y="182" font-size="13" font-weight="700" letter-spacing="1.5" fill="#5b666d">CORE STACK</text>
+<g font-size="15" font-weight="700">
+<rect x="36" y="196" width="132" height="36" rx="18" fill="#2349c6"/><text x="102" y="219" fill="#fff" text-anchor="middle">TYPO3 v11–v14</text>
+<rect x="180" y="196" width="76" height="36" rx="18" fill="#172126"/><text x="218" y="219" fill="#f7f5ef" text-anchor="middle">PHP</text>
+<rect x="268" y="196" width="98" height="36" rx="18" fill="#172126"/><text x="317" y="219" fill="#f7f5ef" text-anchor="middle">Python</text>
+<rect x="378" y="196" width="82" height="36" rx="18" fill="#eeebe3"/><text x="419" y="219" text-anchor="middle">Vue</text>
+<rect x="472" y="196" width="104" height="36" rx="18" fill="#eeebe3"/><text x="524" y="219" text-anchor="middle">AI / RAG</text>
+<rect x="588" y="196" width="132" height="36" rx="18" fill="#eeebe3"/><text x="654" y="219" text-anchor="middle">SEO · AEO · GEO</text>
+<rect x="732" y="196" width="132" height="36" rx="18" fill="#eeebe3"/><text x="798" y="219" text-anchor="middle">CRM APIs</text>
+</g>
+</g>
+</svg>

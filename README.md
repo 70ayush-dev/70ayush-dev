@@ -94,8 +94,9 @@ CMS ──► Structured Content ──► API / Data Layer ──► Frontend �
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=70ayush-dev&show_icons=true&hide_border=true&bg_color=f7f5ef&title_color=2349c6&text_color=172126&icon_color=2349c6&ring_color=2349c6" alt="Ayush Singh's GitHub stats" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=70ayush-dev&layout=compact&hide_border=true&bg_color=f7f5ef&title_color=2349c6&text_color=172126" alt="Most used languages" height="165" />
+<a href="https://ayush404.in/work/">
+  <img src="assets/glance.svg" alt="Ayush Singh at a glance — 3+ years, 10+ TYPO3 extensions, 300k+ records processed; core stack TYPO3, PHP, Python, Vue, AI / RAG, SEO / AEO / GEO and CRM APIs" width="100%" />
+</a>
 
 </div>
 
