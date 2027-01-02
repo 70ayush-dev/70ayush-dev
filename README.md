@@ -114,3 +114,9 @@ CMS ──► Structured Content ──► API / Data Layer ──► Frontend �
 <sub>Personal project enquiries are welcome and considered case by case, separate from my employer.</sub>
 
 </div>
+
+## Support my work
+
+If my work has helped you, you can support me on [Buy Me a Coffee](https://buymeacoffee.com/ayush404).
+
+<a href="https://buymeacoffee.com/ayush404"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ayush404-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy Me a Coffee" /></a>
